@@ -1,0 +1,11 @@
+FG_COLOR = '#1591f4'
+WHITE = '#f2f2f2'
+GRAY = '#d9d9d9'
+BLACK = '#1f1f1f'
+LIGHT_BLACK = '#525252'
+
+TITLE_HEX_COLOR = 0xFF1591F4
+
+
+FONT = 'Helvetica'
+MAIN_TEXT_SIZE = 30
